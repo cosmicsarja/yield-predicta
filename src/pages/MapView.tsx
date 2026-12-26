@@ -75,7 +75,7 @@ export default function MapView() {
   const [activeLayer, setActiveLayer] = useState("precip");
 
   const indicatorKeys = [
-    "wind", "temp", "rain", "clouds", "humidity", "pressure", "storms"
+    "rain", "temp", "wind", "clouds", "humidity", "pressure", "storms"
   ] as const;
 
   return (
@@ -139,7 +139,7 @@ export default function MapView() {
         </CardContent>
       </Card>
 
-      {/* Zoom.earth Map Embed */}
+      {/* Windy Live Map Embed */}
       <Card className="overflow-hidden">
         <CardHeader className="pb-2">
           <div className="flex items-center justify-between">

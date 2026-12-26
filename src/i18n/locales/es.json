@@ -10,7 +10,6 @@
     "smartTips": "Consejos Inteligentes",
     "aiChat": "Asistente de Chat IA",
     "map": "Mapa del Clima",
-    "about": "Sobre los Desarrolladores",
     "settings": "Configuración",
     "logout": "Cerrar Sesión",
     "profile": "Perfil",
@@ -58,10 +57,22 @@
     },
     "howItWorks": {
       "title": "Cómo Funciona",
-      "step1": { "title": "Ingresar Datos", "desc": "Ingresa parámetros del suelo, condiciones climáticas y detalles de la granja" },
-      "step2": { "title": "Análisis IA", "desc": "Nuestros modelos ML procesan tus datos para predicciones precisas" },
-      "step3": { "title": "Obtener Resultados", "desc": "Recibe recomendaciones de cultivos, rendimiento y fertilizantes" },
-      "step4": { "title": "Tomar Decisiones", "desc": "Implementa los conocimientos para optimizar la productividad de tu granja" }
+      "step1": {
+        "title": "Ingresar Datos",
+        "desc": "Ingresa parámetros del suelo, condiciones climáticas y detalles de la granja"
+      },
+      "step2": {
+        "title": "Análisis IA",
+        "desc": "Nuestros modelos ML procesan tus datos para predicciones precisas"
+      },
+      "step3": {
+        "title": "Obtener Resultados",
+        "desc": "Recibe recomendaciones de cultivos, rendimiento y fertilizantes"
+      },
+      "step4": {
+        "title": "Tomar Decisiones",
+        "desc": "Implementa los conocimientos para optimizar la productividad de tu granja"
+      }
     },
     "cta": {
       "title": "¿Listo para Transformar tu Agricultura?",
@@ -70,7 +81,12 @@
     },
     "footer": "© 2025 Asesor Agrícola Inteligente. Impulsado por IA para Agricultores.",
     "trustedBy": "Con la confianza de agricultores",
-    "stats": { "farmers": "Agricultores Activos", "predictions": "Predicciones Realizadas", "accuracy": "Tasa de Precisión", "states": "Estados Cubiertos" }
+    "stats": {
+      "farmers": "Agricultores Activos",
+      "predictions": "Predicciones Realizadas",
+      "accuracy": "Tasa de Precisión",
+      "states": "Estados Cubiertos"
+    }
   },
   "dashboard": {
     "welcome": "Bienvenido a AgriAdvisor",
@@ -120,7 +136,7 @@
     "stormAlerts": "Alertas de Tormenta",
     "temperature": "Temperatura",
     "mapTitle": "Mapa Climático Satelital en Vivo",
-    "mapDesc": "Impulsado por Zoom.earth — Cambia las capas para ver viento, temperatura, lluvia y más.",
+    "mapDesc": "Impulsado por Windy — Cambia las capas para ver viento, temperatura, lluvia y más.",
     "openFullscreen": "Abrir Pantalla Completa",
     "layers": "Capas del Clima",
     "indicators": {
@@ -143,16 +159,6 @@
     "thinking": "Pensando...",
     "you": "Tú",
     "assistant": "Asistente"
-  },
-  "about": {
-    "title": "Sobre el Equipo de Desarrollo",
-    "institute": "Instituto Angadi de Tecnología y Gestión, Belagavi",
-    "department": "5° Semestre – Inteligencia Artificial y Ciencia de Datos",
-    "team": "Miembros del Equipo",
-    "project": "Proyecto Final – Asesor Agrícola Inteligente",
-    "mission": "Nuestra Misión",
-    "missionDesc": "Empoderar a los agricultores con conocimientos impulsados por IA para mejores decisiones agrícolas.",
-    "connect": "Conéctate con Nosotros"
   },
   "settings": {
     "title": "Configuración",
@@ -215,8 +221,50 @@
     "status": "Estado",
     "viewDetails": "Ver Detalles"
   },
-  "results": { "title": "Resumen de Resultados", "subtitle": "Análisis detallado de tus resultados de predicción", "cropResult": "Recomendación de Cultivo", "yieldResult": "Predicción de Rendimiento", "fertilizerResult": "Plan de Fertilizantes", "confidence": "Confianza", "recommendations": "Recomendaciones" },
-  "crop": { "title": "Recomendación de Cultivo", "subtitle": "Obtén las mejores sugerencias de cultivo para tu granja", "soil": "Parámetros del Suelo", "nitrogen": "Nitrógeno (N)", "phosphorus": "Fósforo (P)", "potassium": "Potasio (K)", "ph": "pH del Suelo", "temperature": "Temperatura (°C)", "humidity": "Humedad (%)", "rainfall": "Lluvia (mm)", "submit": "Obtener Recomendación", "recommended": "Cultivo Recomendado", "confidence": "Puntuación de Confianza" },
-  "yield": { "title": "Predicción de Rendimiento", "subtitle": "Pronostica el rendimiento de tu cultivo con precisión", "cropName": "Nombre del Cultivo", "area": "Área (hectáreas)", "season": "Temporada", "state": "Estado", "predict": "Predecir Rendimiento", "expectedYield": "Rendimiento Esperado", "perHectare": "Por Hectárea" },
-  "fertilizer": { "title": "Plan de Fertilizantes", "subtitle": "Recomendaciones óptimas de fertilizantes", "cropName": "Nombre del Cultivo", "soilType": "Tipo de Suelo", "moisture": "Humedad del Suelo", "nitrogen": "Nivel de Nitrógeno", "potassium": "Nivel de Potasio", "phosphorus": "Nivel de Fósforo", "recommend": "Obtener Plan" }
+  "results": {
+    "title": "Resumen de Resultados",
+    "subtitle": "Análisis detallado de tus resultados de predicción",
+    "cropResult": "Recomendación de Cultivo",
+    "yieldResult": "Predicción de Rendimiento",
+    "fertilizerResult": "Plan de Fertilizantes",
+    "confidence": "Confianza",
+    "recommendations": "Recomendaciones"
+  },
+  "crop": {
+    "title": "Recomendación de Cultivo",
+    "subtitle": "Obtén las mejores sugerencias de cultivo para tu granja",
+    "soil": "Parámetros del Suelo",
+    "nitrogen": "Nitrógeno (N)",
+    "phosphorus": "Fósforo (P)",
+    "potassium": "Potasio (K)",
+    "ph": "pH del Suelo",
+    "temperature": "Temperatura (°C)",
+    "humidity": "Humedad (%)",
+    "rainfall": "Lluvia (mm)",
+    "submit": "Obtener Recomendación",
+    "recommended": "Cultivo Recomendado",
+    "confidence": "Puntuación de Confianza"
+  },
+  "yield": {
+    "title": "Predicción de Rendimiento",
+    "subtitle": "Pronostica el rendimiento de tu cultivo con precisión",
+    "cropName": "Nombre del Cultivo",
+    "area": "Área (hectáreas)",
+    "season": "Temporada",
+    "state": "Estado",
+    "predict": "Predecir Rendimiento",
+    "expectedYield": "Rendimiento Esperado",
+    "perHectare": "Por Hectárea"
+  },
+  "fertilizer": {
+    "title": "Plan de Fertilizantes",
+    "subtitle": "Recomendaciones óptimas de fertilizantes",
+    "cropName": "Nombre del Cultivo",
+    "soilType": "Tipo de Suelo",
+    "moisture": "Humedad del Suelo",
+    "nitrogen": "Nivel de Nitrógeno",
+    "potassium": "Nivel de Potasio",
+    "phosphorus": "Nivel de Fósforo",
+    "recommend": "Obtener Plan"
+  }
 }

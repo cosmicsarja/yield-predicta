@@ -1,3 +1,11 @@
+export interface DailyForecastItem {
+  date: string;
+  tempMax: number;
+  tempMin: number;
+  precipitation: number;
+  description: string;
+}
+
 export interface WeatherData {
   temperature: number;
   humidity: number;
@@ -10,6 +18,7 @@ export interface WeatherData {
   latitude: number;
   longitude: number;
   soilMoisture: number | null;
+  forecast: DailyForecastItem[];
 }
 
 interface GeocodingResult {
@@ -65,7 +74,7 @@ export const geocodeLocation = async (query: string): Promise<GeocodingResult> =
   const match = data.results?.[0];
 
   if (!match) {
-    throw new Error("Location not found");
+    throw new Error("Location not found. Try a nearby city or district.");
   }
 
   return match;
@@ -77,7 +86,7 @@ export const fetchWeatherByCoordinates = async (
   location: string
 ): Promise<WeatherData> => {
   const response = await fetch(
-    `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,precipitation,cloud_cover,wind_speed_10m,wind_direction_10m,weather_code&hourly=soil_moisture_0_to_1cm&forecast_days=1&timezone=auto`
+    `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,precipitation,cloud_cover,wind_speed_10m,wind_direction_10m,weather_code&hourly=soil_moisture_0_to_1cm&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&forecast_days=7&timezone=auto`
   );
 
   if (!response.ok) {
@@ -91,6 +100,17 @@ export const fetchWeatherByCoordinates = async (
     throw new Error("Weather data unavailable");
   }
 
+  const daily = data.daily;
+  const forecast: DailyForecastItem[] = Array.isArray(daily?.time)
+    ? daily.time.map((date: string, i: number) => ({
+        date,
+        tempMax: Math.round(daily.temperature_2m_max?.[i] ?? 0),
+        tempMin: Math.round(daily.temperature_2m_min?.[i] ?? 0),
+        precipitation: Number((daily.precipitation_sum?.[i] ?? 0).toFixed(1)),
+        description: weatherCodeMap[daily.weather_code?.[i]] || "Variable",
+      }))
+    : [];
+
   return {
     temperature: Math.round(current.temperature_2m),
     humidity: current.relative_humidity_2m,
@@ -102,9 +122,11 @@ export const fetchWeatherByCoordinates = async (
     location,
     latitude,
     longitude,
-    soilMoisture: typeof data.hourly?.soil_moisture_0_to_1cm?.[0] === "number"
-      ? Math.round(data.hourly.soil_moisture_0_to_1cm[0] * 100)
-      : null,
+    soilMoisture:
+      typeof data.hourly?.soil_moisture_0_to_1cm?.[0] === "number"
+        ? Math.round(data.hourly.soil_moisture_0_to_1cm[0] * 100)
+        : null,
+    forecast,
   };
 };
 

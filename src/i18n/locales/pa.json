@@ -1,29 +1,278 @@
 {
   "nav": {
-    "dashboard": "ਡੈਸ਼ਬੋਰਡ", "cropRecommendation": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼", "yieldPrediction": "ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ", "fertilizerPlan": "ਖਾਦ ਯੋਜਨਾ", "results": "ਨਤੀਜੇ ਦਾ ਸਾਰ", "history": "ਇਤਿਹਾਸ", "weather": "ਮੌਸਮ ਦੇ ਅਪਡੇਟ", "smartTips": "ਸਮਾਰਟ ਸੁਝਾਅ", "aiChat": "ਏਆਈ ਚੈਟ ਸਹਾਇਕ", "map": "ਮੌਸਮ ਦਾ ਨਕਸ਼ਾ", "about": "ਵਿਕਾਸਕਾਰ", "settings": "ਸੈਟਿੰਗਾਂ", "logout": "ਲਾਗ ਆਉਟ", "profile": "ਪ੍ਰੋਫਾਈਲ", "navigation": "ਨੈਵੀਗੇਸ਼ਨ"
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "cropRecommendation": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼",
+    "yieldPrediction": "ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+    "fertilizerPlan": "ਖਾਦ ਯੋਜਨਾ",
+    "results": "ਨਤੀਜੇ ਦਾ ਸਾਰ",
+    "history": "ਇਤਿਹਾਸ",
+    "weather": "ਮੌਸਮ ਦੇ ਅਪਡੇਟ",
+    "smartTips": "ਸਮਾਰਟ ਸੁਝਾਅ",
+    "aiChat": "ਏਆਈ ਚੈਟ ਸਹਾਇਕ",
+    "map": "ਮੌਸਮ ਦਾ ਨਕਸ਼ਾ",
+    "settings": "ਸੈਟਿੰਗਾਂ",
+    "logout": "ਲਾਗ ਆਉਟ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ",
+    "navigation": "ਨੈਵੀਗੇਸ਼ਨ"
   },
   "common": {
-    "signIn": "ਸਾਈਨ ਇਨ", "getStarted": "ਸ਼ੁਰੂ ਕਰੋ", "learnMore": "ਹੋਰ ਜਾਣੋ", "startPredicting": "ਭਵਿੱਖਬਾਣੀ ਸ਼ੁਰੂ ਕਰੋ", "submit": "ਜਮ੍ਹਾਂ ਕਰੋ", "save": "ਸੇਵ ਕਰੋ", "cancel": "ਰੱਦ ਕਰੋ", "close": "ਬੰਦ ਕਰੋ", "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...", "error": "ਗਲਤੀ", "success": "ਸਫਲਤਾ", "language": "ਭਾਸ਼ਾ", "search": "ਖੋਜੋ", "send": "ਭੇਜੋ", "saving": "ਸੇਵ ਹੋ ਰਿਹਾ ਹੈ...", "saveChanges": "ਬਦਲਾਅ ਸੇਵ ਕਰੋ", "getWeather": "ਮੌਸਮ ਪ੍ਰਾਪਤ ਕਰੋ", "back": "ਪਿੱਛੇ", "newPrediction": "ਨਵੀਂ ਭਵਿੱਖਬਾਣੀ", "viewAll": "ਸਭ ਦੇਖੋ", "noData": "ਕੋਈ ਡਾਟਾ ਨਹੀਂ"
+    "signIn": "ਸਾਈਨ ਇਨ",
+    "getStarted": "ਸ਼ੁਰੂ ਕਰੋ",
+    "learnMore": "ਹੋਰ ਜਾਣੋ",
+    "startPredicting": "ਭਵਿੱਖਬਾਣੀ ਸ਼ੁਰੂ ਕਰੋ",
+    "submit": "ਜਮ੍ਹਾਂ ਕਰੋ",
+    "save": "ਸੇਵ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "error": "ਗਲਤੀ",
+    "success": "ਸਫਲਤਾ",
+    "language": "ਭਾਸ਼ਾ",
+    "search": "ਖੋਜੋ",
+    "send": "ਭੇਜੋ",
+    "saving": "ਸੇਵ ਹੋ ਰਿਹਾ ਹੈ...",
+    "saveChanges": "ਬਦਲਾਅ ਸੇਵ ਕਰੋ",
+    "getWeather": "ਮੌਸਮ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "back": "ਪਿੱਛੇ",
+    "newPrediction": "ਨਵੀਂ ਭਵਿੱਖਬਾਣੀ",
+    "viewAll": "ਸਭ ਦੇਖੋ",
+    "noData": "ਕੋਈ ਡਾਟਾ ਨਹੀਂ"
   },
   "home": {
-    "title": "ਏਆਈ ਸਮਾਰਟ ਐਗਰੀਕਲਚਰ ਸਲਾਹਕਾਰ", "subtitle": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼, ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ ਅਤੇ ਖਾਦ ਲਈ ਉੱਨਤ ਏਆਈ ਨਾਲ ਡਾਟਾ ਆਧਾਰਿਤ ਖੇਤੀ ਫੈਸਲੇ ਲਓ।",
-    "features": { "crop": { "title": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼", "desc": "ਆਪਣੀ ਮਿੱਟੀ ਅਤੇ ਮੌਸਮ ਡੇਟਾ ਦੇ ਅਧਾਰ ਤੇ ਵਧੀਆ ਫਸਲਾਂ ਲਈ ਏਆਈ ਸੁਝਾਅ ਪ੍ਰਾਪਤ ਕਰੋ" }, "yield": { "title": "ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ", "desc": "ਵਧੀਆ ਯੋਜਨਾ ਬਣਾਉਣ ਅਤੇ ਮੁਨਾਫੇ ਲਈ ਉਮੀਦ ਕੀਤੇ ਝਾੜ ਦੀ ਸਹੀ ਭਵਿੱਖਬਾਣੀ" }, "fertilizer": { "title": "ਖਾਦ ਸਲਾਹ", "desc": "ਮਿੱਟੀ ਦੀ ਸਿਹਤ ਅਤੇ ਫਸਲਾਂ ਦੇ ਝਾੜ ਵਿੱਚ ਸੁਧਾਰ ਕਰਨ ਲਈ ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ" } },
-    "howItWorks": { "title": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ", "step1": { "title": "ਡੇਟਾ ਦਰਜ ਕਰੋ", "desc": "ਮਿੱਟੀ ਦੇ ਮਾਪਦੰਡ, ਮੌਸਮ ਅਤੇ ਖੇਤ ਦੇ ਵੇਰਵੇ ਇਨਪੁਟ ਕਰੋ" }, "step2": { "title": "ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ", "desc": "ਸਾਡੇ ਮਾਡਲ ਸਹੀ ਭਵਿੱਖਬਾਣੀਆਂ ਲਈ ਤੁਹਾਡੇ ਡੇਟਾ ਦੀ ਪ੍ਰਕਿਰਿਆ ਕਰਦੇ ਹਨ" }, "step3": { "title": "ਨਤੀਜੇ ਪ੍ਰਾਪਤ ਕਰੋ", "desc": "ਫਸਲ, ਝਾੜ ਅਤੇ ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰਾਪਤ ਕਰੋ" }, "step4": { "title": "ਫੈਸਲੇ ਲਓ", "desc": "ਖੇਤੀਬਾੜੀ ਉਤਪਾਦਕਤਾ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਉਣ ਲਈ ਲਾਗੂ ਕਰੋ" } },
-    "cta": { "title": "ਕੀ ਤੁਸੀਂ ਆਪਣੀ ਖੇਤੀ ਨੂੰ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋ?", "subtitle": "ਸਮਾਰਟ ਫੈਸਲੇ ਲੈਣ ਲਈ ਏਆਈ ਦੀ ਵਰਤੋਂ ਕਰ ਰਹੇ ਕਿਸਾਨਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ", "button": "ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ" },
-    "footer": "© 2025 ਸਮਾਰਟ ਖੇਤੀ ਸਲਾਹਕਾਰ। ਏਆਈ ਦੁਆਰਾ ਸੰਚਾਲਿਤ।", "trustedBy": "ਕਿਸਾਨਾਂ ਦਾ ਭਰੋਸਾ", "stats": { "farmers": "ਕਿਸਾਨ", "predictions": "ਭਵਿੱਖਬਾਣੀਆਂ", "accuracy": "ਸ਼ੁੱਧਤਾ", "states": "ਰਾਜ" }
+    "title": "ਏਆਈ ਸਮਾਰਟ ਐਗਰੀਕਲਚਰ ਸਲਾਹਕਾਰ",
+    "subtitle": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼, ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ ਅਤੇ ਖਾਦ ਲਈ ਉੱਨਤ ਏਆਈ ਨਾਲ ਡਾਟਾ ਆਧਾਰਿਤ ਖੇਤੀ ਫੈਸਲੇ ਲਓ।",
+    "features": {
+      "crop": {
+        "title": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼",
+        "desc": "ਆਪਣੀ ਮਿੱਟੀ ਅਤੇ ਮੌਸਮ ਡੇਟਾ ਦੇ ਅਧਾਰ ਤੇ ਵਧੀਆ ਫਸਲਾਂ ਲਈ ਏਆਈ ਸੁਝਾਅ ਪ੍ਰਾਪਤ ਕਰੋ"
+      },
+      "yield": {
+        "title": "ਝਾੜ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+        "desc": "ਵਧੀਆ ਯੋਜਨਾ ਬਣਾਉਣ ਅਤੇ ਮੁਨਾਫੇ ਲਈ ਉਮੀਦ ਕੀਤੇ ਝਾੜ ਦੀ ਸਹੀ ਭਵਿੱਖਬਾਣੀ"
+      },
+      "fertilizer": {
+        "title": "ਖਾਦ ਸਲਾਹ",
+        "desc": "ਮਿੱਟੀ ਦੀ ਸਿਹਤ ਅਤੇ ਫਸਲਾਂ ਦੇ ਝਾੜ ਵਿੱਚ ਸੁਧਾਰ ਕਰਨ ਲਈ ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ"
+      }
+    },
+    "howItWorks": {
+      "title": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+      "step1": {
+        "title": "ਡੇਟਾ ਦਰਜ ਕਰੋ",
+        "desc": "ਮਿੱਟੀ ਦੇ ਮਾਪਦੰਡ, ਮੌਸਮ ਅਤੇ ਖੇਤ ਦੇ ਵੇਰਵੇ ਇਨਪੁਟ ਕਰੋ"
+      },
+      "step2": {
+        "title": "ਏਆਈ ਵਿਸ਼ਲੇਸ਼ਣ",
+        "desc": "ਸਾਡੇ ਮਾਡਲ ਸਹੀ ਭਵਿੱਖਬਾਣੀਆਂ ਲਈ ਤੁਹਾਡੇ ਡੇਟਾ ਦੀ ਪ੍ਰਕਿਰਿਆ ਕਰਦੇ ਹਨ"
+      },
+      "step3": {
+        "title": "ਨਤੀਜੇ ਪ੍ਰਾਪਤ ਕਰੋ",
+        "desc": "ਫਸਲ, ਝਾੜ ਅਤੇ ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰਾਪਤ ਕਰੋ"
+      },
+      "step4": {
+        "title": "ਫੈਸਲੇ ਲਓ",
+        "desc": "ਖੇਤੀਬਾੜੀ ਉਤਪਾਦਕਤਾ ਨੂੰ ਅਨੁਕੂਲ ਬਣਾਉਣ ਲਈ ਲਾਗੂ ਕਰੋ"
+      }
+    },
+    "cta": {
+      "title": "ਕੀ ਤੁਸੀਂ ਆਪਣੀ ਖੇਤੀ ਨੂੰ ਬਦਲਣ ਲਈ ਤਿਆਰ ਹੋ?",
+      "subtitle": "ਸਮਾਰਟ ਫੈਸਲੇ ਲੈਣ ਲਈ ਏਆਈ ਦੀ ਵਰਤੋਂ ਕਰ ਰਹੇ ਕਿਸਾਨਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ",
+      "button": "ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "footer": "© 2025 ਸਮਾਰਟ ਖੇਤੀ ਸਲਾਹਕਾਰ। ਏਆਈ ਦੁਆਰਾ ਸੰਚਾਲਿਤ।",
+    "trustedBy": "ਕਿਸਾਨਾਂ ਦਾ ਭਰੋਸਾ",
+    "stats": {
+      "farmers": "ਕਿਸਾਨ",
+      "predictions": "ਭਵਿੱਖਬਾਣੀਆਂ",
+      "accuracy": "ਸ਼ੁੱਧਤਾ",
+      "states": "ਰਾਜ"
+    }
   },
-  "dashboard": { "welcome": "AgriAdvisor ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ", "subtitle": "ਤੁਹਾਡਾ ਏਆਈ ਖੇਤੀ ਸਾਥੀ", "quickActions": "ਤੇਜ਼ ਕਾਰਵਾਈਆਂ", "recentPredictions": "ਹਾਲੀਆ ਭਵਿੱਖਬਾਣੀਆਂ", "totalPredictions": "ਕੁੱਲ ਭਵਿੱਖਬਾਣੀਆਂ", "cropsSuggested": "ਸੁਝਾਈਆਂ ਫਸਲਾਂ", "avgYield": "ਔਸਤ ਝਾੜ", "activeAlerts": "ਸਰਗਰਮ ਅਲਰਟ", "noPredictions": "ਅਜੇ ਕੋਈ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ। ਆਪਣੀ ਪਹਿਲੀ ਭਵਿੱਖਬਾਣੀ ਸ਼ੁਰੂ ਕਰੋ!", "viewHistory": "ਇਤਿਹਾਸ ਦੇਖੋ" },
-  "weather": { "title": "ਮੌਸਮ ਅਪਡੇਟ", "subtitle": "ਤੁਹਾਡੇ ਖੇਤ ਲਈ ਰੀਅਲ-ਟਾਈਮ ਮੌਸਮ ਦੀ ਜਾਣਕਾਰੀ", "current": "ਮੌਜੂਦਾ ਮੌਸਮ", "temperature": "ਤਾਪਮਾਨ", "humidity": "ਨਮੀ", "rainfall": "ਬਾਰਿਸ਼", "windSpeed": "ਹਵਾ ਦੀ ਗਤੀ", "windDirection": "ਹਵਾ ਦੀ ਦਿਸ਼ਾ", "cloudCover": "ਬੱਦਲ", "city": "ਸ਼ਹਿਰ", "searchPlaceholder": "ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ...", "search": "ਖੋਜੋ", "forecast": "7 ਦਿਨਾਂ ਦੀ ਭਵਿੱਖਬਾਣੀ", "searchLocation": "ਟਿਕਾਣਾ ਖੋਜੋ", "enterCity": "ਮੌਸਮ ਡੇਟਾ ਲਈ ਸ਼ਹਿਰ ਦਰਜ ਕਰੋ", "currentTemp": "ਮੌਜੂਦਾ ਤਾਪਮਾਨ", "relativeHumidity": "ਨਮੀ", "currentWind": "ਹਵਾ ਦੀ ਗਤੀ", "direction": "ਦਿਸ਼ਾ", "skyCoverage": "ਅਸਮਾਨ", "currentPrecip": "ਮੌਜੂਦਾ ਬਾਰਿਸ਼", "farmingRecs": "ਖੇਤੀ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ", "liveInfo": "ਲਾਈਵ ਮੌਸਮ ਜਾਣਕਾਰੀ", "noWeatherYet": "ਮੌਸਮ ਦੇਖਣ ਲਈ ਸ਼ਹਿਰ ਖੋਜੋ" },
-  "map": { "title": "ਖੇਤੀ ਦਾ ਨਕਸ਼ਾ ਅਤੇ ਮੌਸਮ", "subtitle": "ਲਾਈਵ ਸੈਟੇਲਾਈਟ ਮੌਸਮ ਨਕਸ਼ਾ", "rainfall": "ਬਾਰਿਸ਼", "cloudCover": "ਬੱਦਲ", "windSpeed": "ਹਵਾ ਦੀ ਗਤੀ", "stormAlerts": "ਤੂਫਾਨ ਦੀ ਚੇਤਾਵਨੀ", "temperature": "ਤਾਪਮਾਨ", "mapTitle": "ਸੈਟੇਲਾਈਟ ਮੌਸਮ ਨਕਸ਼ਾ", "mapDesc": "Zoom.earth ਦੁਆਰਾ — ਤਾਪਮਾਨ, ਬਾਰਿਸ਼ ਆਦਿ ਦੇਖੋ।", "openFullscreen": "ਪੂਰੀ ਸਕ੍ਰੀਨ ਖੋਲ੍ਹੋ", "layers": "ਮੌਸਮ ਦੀਆਂ ਪਰਤਾਂ", "layerGuide": "ਪਰਤ ਗਾਈਡ", "usage": { "title": "ਨਕਸ਼ਾ ਗਾਈਡ", "zoom": "ਜ਼ੂਮ ਕਰਨ ਲਈ +/- ਬਟਨ", "pan": "ਖਿਸਕਾਉਣ ਲਈ ਡਰੈਗ ਕਰੋ", "layers": "ਪਰਤਾਂ ਬਦਲੋ", "markers": "ਮਾਰਕਰਾਂ 'ਤੇ ਕਲਿੱਕ ਕਰੋ", "combine": "ਡਾਟਾ ਮਿਲਾਓ" }, "indicators": { "wind": "ਹਵਾ ਦੀ ਗਤੀ", "temp": "ਤਾਪਮਾਨ", "rain": "ਬਾਰਿਸ਼", "clouds": "ਬੱਦਲ", "humidity": "ਨਮੀ", "pressure": "ਦਬਾਅ", "storms": "ਤੂਫਾਨ" } },
-  "chat": { "title": "ਏਆਈ ਚੈਟ ਸਹਾਇਕ", "subtitle": "ਮੈਨੂੰ ਫਸਲਾਂ ਬਾਰੇ ਕੁਝ ਵੀ ਪੁੱਛੋ", "placeholder": "ਪੁੱਛੋ...", "send": "ਭੇਜੋ", "quickQuestions": "ਤੇਜ਼ ਸਵਾਲ", "context": "ਮੇਰੇ ਕੋਲ ਤੁਹਾਡਾ ਡਾਟਾ ਹੈ", "thinking": "ਸੋਚ ਰਿਹਾ ਹੈ...", "you": "ਤੁਸੀਂ", "assistant": "ਸਹਾਇਕ" },
-  "about": { "title": "ਵਿਕਾਸ ਟੀਮ", "institute": "ਕਾਲਜ", "department": "ਡਿਪਾਰਟਮੈਂਟ", "team": "ਟੀਮ", "project": "ਪ੍ਰੋਜੈਕਟ", "mission": "ਸਾਡਾ ਮਿਸ਼ਨ", "missionDesc": "ਕਿਸਾਨਾਂ ਦਾ ਸਸ਼ਕਤੀਕਰਨ।", "connect": "ਸੰਪਰਕ ਕਰੋ" },
-  "settings": { "title": "ਸੈਟਿੰਗਾਂ", "subtitle": "ਖਾਤਾ ਪ੍ਰਬੰਧਿਤ ਕਰੋ", "profileInfo": "ਪ੍ਰੋਫਾਈਲ ਜਾਣਕਾਰੀ", "profileDesc": "ਵੇਰਵੇ ਅੱਪਡੇਟ ਕਰੋ", "fullName": "ਪੂਰਾ ਨਾਮ", "namePlaceholder": "ਨਾਮ", "farmLocation": "ਖੇਤ ਦਾ ਸਥਾਨ", "locationPlaceholder": "ਸ਼ਹਿਰ", "farmSize": "ਆਕਾਰ", "sizePlaceholder": "ਆਕਾਰ", "weatherIntegration": "ਮੌਸਮ ਏਕੀਕਰਣ", "weatherDesc": "ਕੋਈ API ਨਹੀਂ।", "languageSettings": "ਭਾਸ਼ਾ", "languageDesc": "ਭਾਸ਼ਾ ਚੁਣੋ", "theme": "ਥੀਮ", "themeDesc": "ਬਦਲੋ" },
-  "profile": { "title": "ਪ੍ਰੋਫਾਈਲ", "subtitle": "ਖਾਤਾ ਵੇਰਵੇ", "email": "ਈਮੇਲ", "memberSince": "ਮੈਂਬਰ", "farmDetails": "ਖੇਤ ਵੇਰਵੇ", "editProfile": "ਐਡਿਟ ਕਰੋ", "predictions": "ਭਵਿੱਖਬਾਣੀਆਂ", "location": "ਸਥਾਨ", "size": "ਆਕਾਰ" },
-  "auth": { "title": "ਜੀ ਆਇਆਂ ਨੂੰ", "subtitle": "ਸਾਈਨ ਇਨ ਕਰੋ", "email": "ਈਮੇਲ", "password": "ਪਾਸਵਰਡ", "signIn": "ਲਾਗਇਨ", "signUp": "ਖਾਤਾ ਬਣਾਓ", "createAccount": "ਬਣਾਓ", "haveAccount": "ਖਾਤਾ ਹੈ?", "noAccount": "ਖਾਤਾ ਨਹੀਂ?", "emailPlaceholder": "ਈਮੇਲ", "passwordPlaceholder": "ਪਾਸਵਰਡ" },
-  "smartTips": { "title": "ਸਮਾਰਟ ਸੁਝਾਅ", "subtitle": "ਮਾਹਰਾਂ ਦੀ ਸਲਾਹ", "seasonal": "ਮੌਸਮੀ ਸੁਝਾਅ", "soil": "ਮਿੱਟੀ ਦੀ ਸਿਹਤ", "water": "ਪਾਣੀ ਪ੍ਰਬੰਧਨ", "pest": "ਕੀਟ ਕੰਟਰੋਲ", "harvest": "ਵਾਢੀ" },
-  "history": { "title": "ਭਵਿੱਖਬਾਣੀ ਇਤਿਹਾਸ", "subtitle": "ਪੁਰਾਣੀਆਂ ਭਵਿੱਖਬਾਣੀਆਂ", "noPredictions": "ਕੋਈ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ।", "date": "ਮਿਤੀ", "crop": "ਫਸਲ", "yield": "ਝਾੜ", "status": "ਸਥਿਤੀ", "viewDetails": "ਵੇਰਵੇ ਦੇਖੋ" },
-  "results": { "title": "ਨਤੀਜੇ", "subtitle": "ਤੁਹਾਡੇ ਨਤੀਜੇ", "cropResult": "ਫਸਲ", "yieldResult": "ਝਾੜ", "fertilizerResult": "ਖਾਦ", "confidence": "ਭਰੋਸਾ", "recommendations": "ਸਿਫ਼ਾਰਸ਼ਾਂ" },
-  "crop": { "title": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼", "subtitle": "ਵਧੀਆ ਫਸਲਾਂ", "soil": "ਮਿੱਟੀ", "nitrogen": "ਨਾਈਟ੍ਰੋਜਨ", "phosphorus": "ਫਾਸਫੋਰਸ", "potassium": "ਪੋਟਾਸ਼ੀਅਮ", "ph": "pH", "temperature": "ਤਾਪਮਾਨ", "humidity": "ਨਮੀ", "rainfall": "ਬਾਰਿਸ਼", "submit": "ਪ੍ਰਾਪਤ ਕਰੋ", "recommended": "ਸੁਝਾਈ ਫਸਲ", "confidence": "ਸਕੋਰ" },
-  "yield": { "title": "ਝਾੜ", "subtitle": "ਝਾੜ ਦਾ ਅੰਦਾਜ਼ਾ", "cropName": "ਫਸਲ ਦਾ ਨਾਮ", "area": "ਖੇਤਰ", "season": "ਮੌਸਮ", "state": "ਰਾਜ", "predict": "ਭਵਿੱਖਬਾਣੀ ਕਰੋ", "expectedYield": "ਅੰਦਾਜ਼ਨ ਝਾੜ", "perHectare": "ਪ੍ਰਤੀ ਹੈਕਟੇਅਰ" },
-  "fertilizer": { "title": "ਖਾਦ ਯੋਜਨਾ", "subtitle": "ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ", "cropName": "ਫਸਲ", "soilType": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ", "moisture": "ਨਮੀ", "nitrogen": "N", "potassium": "K", "phosphorus": "P", "recommend": "ਯੋਜਨਾ ਪ੍ਰਾਪਤ ਕਰੋ" }
+  "dashboard": {
+    "welcome": "AgriAdvisor ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ",
+    "subtitle": "ਤੁਹਾਡਾ ਏਆਈ ਖੇਤੀ ਸਾਥੀ",
+    "quickActions": "ਤੇਜ਼ ਕਾਰਵਾਈਆਂ",
+    "recentPredictions": "ਹਾਲੀਆ ਭਵਿੱਖਬਾਣੀਆਂ",
+    "totalPredictions": "ਕੁੱਲ ਭਵਿੱਖਬਾਣੀਆਂ",
+    "cropsSuggested": "ਸੁਝਾਈਆਂ ਫਸਲਾਂ",
+    "avgYield": "ਔਸਤ ਝਾੜ",
+    "activeAlerts": "ਸਰਗਰਮ ਅਲਰਟ",
+    "noPredictions": "ਅਜੇ ਕੋਈ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ। ਆਪਣੀ ਪਹਿਲੀ ਭਵਿੱਖਬਾਣੀ ਸ਼ੁਰੂ ਕਰੋ!",
+    "viewHistory": "ਇਤਿਹਾਸ ਦੇਖੋ"
+  },
+  "weather": {
+    "title": "ਮੌਸਮ ਅਪਡੇਟ",
+    "subtitle": "ਤੁਹਾਡੇ ਖੇਤ ਲਈ ਰੀਅਲ-ਟਾਈਮ ਮੌਸਮ ਦੀ ਜਾਣਕਾਰੀ",
+    "current": "ਮੌਜੂਦਾ ਮੌਸਮ",
+    "temperature": "ਤਾਪਮਾਨ",
+    "humidity": "ਨਮੀ",
+    "rainfall": "ਬਾਰਿਸ਼",
+    "windSpeed": "ਹਵਾ ਦੀ ਗਤੀ",
+    "windDirection": "ਹਵਾ ਦੀ ਦਿਸ਼ਾ",
+    "cloudCover": "ਬੱਦਲ",
+    "city": "ਸ਼ਹਿਰ",
+    "searchPlaceholder": "ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ...",
+    "search": "ਖੋਜੋ",
+    "forecast": "7 ਦਿਨਾਂ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+    "searchLocation": "ਟਿਕਾਣਾ ਖੋਜੋ",
+    "enterCity": "ਮੌਸਮ ਡੇਟਾ ਲਈ ਸ਼ਹਿਰ ਦਰਜ ਕਰੋ",
+    "currentTemp": "ਮੌਜੂਦਾ ਤਾਪਮਾਨ",
+    "relativeHumidity": "ਨਮੀ",
+    "currentWind": "ਹਵਾ ਦੀ ਗਤੀ",
+    "direction": "ਦਿਸ਼ਾ",
+    "skyCoverage": "ਅਸਮਾਨ",
+    "currentPrecip": "ਮੌਜੂਦਾ ਬਾਰਿਸ਼",
+    "farmingRecs": "ਖੇਤੀ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ",
+    "liveInfo": "ਲਾਈਵ ਮੌਸਮ ਜਾਣਕਾਰੀ",
+    "noWeatherYet": "ਮੌਸਮ ਦੇਖਣ ਲਈ ਸ਼ਹਿਰ ਖੋਜੋ"
+  },
+  "map": {
+    "title": "ਖੇਤੀ ਦਾ ਨਕਸ਼ਾ ਅਤੇ ਮੌਸਮ",
+    "subtitle": "ਲਾਈਵ ਸੈਟੇਲਾਈਟ ਮੌਸਮ ਨਕਸ਼ਾ",
+    "rainfall": "ਬਾਰਿਸ਼",
+    "cloudCover": "ਬੱਦਲ",
+    "windSpeed": "ਹਵਾ ਦੀ ਗਤੀ",
+    "stormAlerts": "ਤੂਫਾਨ ਦੀ ਚੇਤਾਵਨੀ",
+    "temperature": "ਤਾਪਮਾਨ",
+    "mapTitle": "ਸੈਟੇਲਾਈਟ ਮੌਸਮ ਨਕਸ਼ਾ",
+    "mapDesc": "Windy ਦੁਆਰਾ — ਤਾਪਮਾਨ, ਬਾਰਿਸ਼ ਆਦਿ ਦੇਖੋ।",
+    "openFullscreen": "ਪੂਰੀ ਸਕ੍ਰੀਨ ਖੋਲ੍ਹੋ",
+    "layers": "ਮੌਸਮ ਦੀਆਂ ਪਰਤਾਂ",
+    "layerGuide": "ਪਰਤ ਗਾਈਡ",
+    "usage": {
+      "title": "ਨਕਸ਼ਾ ਗਾਈਡ",
+      "zoom": "ਜ਼ੂਮ ਕਰਨ ਲਈ +/- ਬਟਨ",
+      "pan": "ਖਿਸਕਾਉਣ ਲਈ ਡਰੈਗ ਕਰੋ",
+      "layers": "ਪਰਤਾਂ ਬਦਲੋ",
+      "markers": "ਮਾਰਕਰਾਂ 'ਤੇ ਕਲਿੱਕ ਕਰੋ",
+      "combine": "ਡਾਟਾ ਮਿਲਾਓ"
+    },
+    "indicators": {
+      "wind": "ਹਵਾ ਦੀ ਗਤੀ",
+      "temp": "ਤਾਪਮਾਨ",
+      "rain": "ਬਾਰਿਸ਼",
+      "clouds": "ਬੱਦਲ",
+      "humidity": "ਨਮੀ",
+      "pressure": "ਦਬਾਅ",
+      "storms": "ਤੂਫਾਨ"
+    }
+  },
+  "chat": {
+    "title": "ਏਆਈ ਚੈਟ ਸਹਾਇਕ",
+    "subtitle": "ਮੈਨੂੰ ਫਸਲਾਂ ਬਾਰੇ ਕੁਝ ਵੀ ਪੁੱਛੋ",
+    "placeholder": "ਪੁੱਛੋ...",
+    "send": "ਭੇਜੋ",
+    "quickQuestions": "ਤੇਜ਼ ਸਵਾਲ",
+    "context": "ਮੇਰੇ ਕੋਲ ਤੁਹਾਡਾ ਡਾਟਾ ਹੈ",
+    "thinking": "ਸੋਚ ਰਿਹਾ ਹੈ...",
+    "you": "ਤੁਸੀਂ",
+    "assistant": "ਸਹਾਇਕ"
+  },
+  "settings": {
+    "title": "ਸੈਟਿੰਗਾਂ",
+    "subtitle": "ਖਾਤਾ ਪ੍ਰਬੰਧਿਤ ਕਰੋ",
+    "profileInfo": "ਪ੍ਰੋਫਾਈਲ ਜਾਣਕਾਰੀ",
+    "profileDesc": "ਵੇਰਵੇ ਅੱਪਡੇਟ ਕਰੋ",
+    "fullName": "ਪੂਰਾ ਨਾਮ",
+    "namePlaceholder": "ਨਾਮ",
+    "farmLocation": "ਖੇਤ ਦਾ ਸਥਾਨ",
+    "locationPlaceholder": "ਸ਼ਹਿਰ",
+    "farmSize": "ਆਕਾਰ",
+    "sizePlaceholder": "ਆਕਾਰ",
+    "weatherIntegration": "ਮੌਸਮ ਏਕੀਕਰਣ",
+    "weatherDesc": "ਕੋਈ API ਨਹੀਂ।",
+    "languageSettings": "ਭਾਸ਼ਾ",
+    "languageDesc": "ਭਾਸ਼ਾ ਚੁਣੋ",
+    "theme": "ਥੀਮ",
+    "themeDesc": "ਬਦਲੋ"
+  },
+  "profile": {
+    "title": "ਪ੍ਰੋਫਾਈਲ",
+    "subtitle": "ਖਾਤਾ ਵੇਰਵੇ",
+    "email": "ਈਮੇਲ",
+    "memberSince": "ਮੈਂਬਰ",
+    "farmDetails": "ਖੇਤ ਵੇਰਵੇ",
+    "editProfile": "ਐਡਿਟ ਕਰੋ",
+    "predictions": "ਭਵਿੱਖਬਾਣੀਆਂ",
+    "location": "ਸਥਾਨ",
+    "size": "ਆਕਾਰ"
+  },
+  "auth": {
+    "title": "ਜੀ ਆਇਆਂ ਨੂੰ",
+    "subtitle": "ਸਾਈਨ ਇਨ ਕਰੋ",
+    "email": "ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "signIn": "ਲਾਗਇਨ",
+    "signUp": "ਖਾਤਾ ਬਣਾਓ",
+    "createAccount": "ਬਣਾਓ",
+    "haveAccount": "ਖਾਤਾ ਹੈ?",
+    "noAccount": "ਖਾਤਾ ਨਹੀਂ?",
+    "emailPlaceholder": "ਈਮੇਲ",
+    "passwordPlaceholder": "ਪਾਸਵਰਡ"
+  },
+  "smartTips": {
+    "title": "ਸਮਾਰਟ ਸੁਝਾਅ",
+    "subtitle": "ਮਾਹਰਾਂ ਦੀ ਸਲਾਹ",
+    "seasonal": "ਮੌਸਮੀ ਸੁਝਾਅ",
+    "soil": "ਮਿੱਟੀ ਦੀ ਸਿਹਤ",
+    "water": "ਪਾਣੀ ਪ੍ਰਬੰਧਨ",
+    "pest": "ਕੀਟ ਕੰਟਰੋਲ",
+    "harvest": "ਵਾਢੀ"
+  },
+  "history": {
+    "title": "ਭਵਿੱਖਬਾਣੀ ਇਤਿਹਾਸ",
+    "subtitle": "ਪੁਰਾਣੀਆਂ ਭਵਿੱਖਬਾਣੀਆਂ",
+    "noPredictions": "ਕੋਈ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ।",
+    "date": "ਮਿਤੀ",
+    "crop": "ਫਸਲ",
+    "yield": "ਝਾੜ",
+    "status": "ਸਥਿਤੀ",
+    "viewDetails": "ਵੇਰਵੇ ਦੇਖੋ"
+  },
+  "results": {
+    "title": "ਨਤੀਜੇ",
+    "subtitle": "ਤੁਹਾਡੇ ਨਤੀਜੇ",
+    "cropResult": "ਫਸਲ",
+    "yieldResult": "ਝਾੜ",
+    "fertilizerResult": "ਖਾਦ",
+    "confidence": "ਭਰੋਸਾ",
+    "recommendations": "ਸਿਫ਼ਾਰਸ਼ਾਂ"
+  },
+  "crop": {
+    "title": "ਫਸਲ ਦੀ ਸਿਫ਼ਾਰਸ਼",
+    "subtitle": "ਵਧੀਆ ਫਸਲਾਂ",
+    "soil": "ਮਿੱਟੀ",
+    "nitrogen": "ਨਾਈਟ੍ਰੋਜਨ",
+    "phosphorus": "ਫਾਸਫੋਰਸ",
+    "potassium": "ਪੋਟਾਸ਼ੀਅਮ",
+    "ph": "pH",
+    "temperature": "ਤਾਪਮਾਨ",
+    "humidity": "ਨਮੀ",
+    "rainfall": "ਬਾਰਿਸ਼",
+    "submit": "ਪ੍ਰਾਪਤ ਕਰੋ",
+    "recommended": "ਸੁਝਾਈ ਫਸਲ",
+    "confidence": "ਸਕੋਰ"
+  },
+  "yield": {
+    "title": "ਝਾੜ",
+    "subtitle": "ਝਾੜ ਦਾ ਅੰਦਾਜ਼ਾ",
+    "cropName": "ਫਸਲ ਦਾ ਨਾਮ",
+    "area": "ਖੇਤਰ",
+    "season": "ਮੌਸਮ",
+    "state": "ਰਾਜ",
+    "predict": "ਭਵਿੱਖਬਾਣੀ ਕਰੋ",
+    "expectedYield": "ਅੰਦਾਜ਼ਨ ਝਾੜ",
+    "perHectare": "ਪ੍ਰਤੀ ਹੈਕਟੇਅਰ"
+  },
+  "fertilizer": {
+    "title": "ਖਾਦ ਯੋਜਨਾ",
+    "subtitle": "ਖਾਦ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ",
+    "cropName": "ਫਸਲ",
+    "soilType": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ",
+    "moisture": "ਨਮੀ",
+    "nitrogen": "N",
+    "potassium": "K",
+    "phosphorus": "P",
+    "recommend": "ਯੋਜਨਾ ਪ੍ਰਾਪਤ ਕਰੋ"
+  }
 }

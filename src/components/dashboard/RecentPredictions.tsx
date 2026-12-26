@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Eye, Calendar } from "lucide-react";
+import { Eye, Calendar, Sparkles } from "lucide-react";
 import { fetchPredictionHistory, type PredictionSummary } from "@/lib/dashboard-data";
 
 const RecentPredictions = () => {
@@ -16,7 +16,7 @@ const RecentPredictions = () => {
 
   const fetchRecent = async () => {
     try {
-      const data = await fetchPredictionHistory(3);
+      const data = await fetchPredictionHistory(4);
       setRecent(data);
     } catch (error) {
       console.error("Fetch recent error:", error);
@@ -27,80 +27,76 @@ const RecentPredictions = () => {
 
   if (loading) {
     return (
-      <Card className="shadow-medium">
-        <CardContent className="py-8">
-          <div className="animate-pulse text-center">Loading recent predictions...</div>
-        </CardContent>
-      </Card>
-    );
-  }
-
-  if (recent.length === 0) {
-    return (
-      <Card className="shadow-medium">
-        <CardHeader>
-          <CardTitle>Recent Predictions</CardTitle>
-          <CardDescription>Your latest AI-powered analyses</CardDescription>
-        </CardHeader>
-        <CardContent className="py-8 text-center">
-          <p className="text-muted-foreground mb-4">
-            No predictions yet. Get started with your first analysis!
-          </p>
-          <Button onClick={() => navigate("/new-prediction")}>
-            Create First Prediction
-          </Button>
+      <Card className="shadow-soft h-full">
+        <CardContent className="py-12 text-center text-sm text-muted-foreground animate-pulse">
+          Loading recent predictions...
         </CardContent>
       </Card>
     );
   }
 
   return (
-    <Card className="shadow-medium">
-      <CardHeader>
-        <div className="flex items-center justify-between">
+    <Card className="shadow-soft h-full flex flex-col">
+      <CardHeader className="pb-3">
+        <div className="flex items-center justify-between gap-2">
           <div>
-            <CardTitle>Recent Predictions</CardTitle>
-            <CardDescription>Your latest AI-powered analyses</CardDescription>
+            <CardTitle className="text-base">Recent Predictions</CardTitle>
+            <CardDescription>Your latest field analyses</CardDescription>
           </div>
-          <Button variant="outline" onClick={() => navigate("/history")}>
-            View All
-          </Button>
+          {recent.length > 0 && (
+            <Button variant="ghost" size="sm" onClick={() => navigate("/history")}>
+              View All
+            </Button>
+          )}
         </div>
       </CardHeader>
-      <CardContent>
-        <div className="space-y-4">
-          {recent.map(({ input, result }) => (
-            <div
-              key={input.id}
-              className="flex items-center justify-between p-4 rounded-lg border bg-card hover:shadow-medium transition-smooth"
-            >
-              <div className="flex-1">
-                <p className="font-semibold text-lg mb-1">
-                  {result?.best_crop || "Processing..."}
-                </p>
-                <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                  <span className="flex items-center gap-1">
-                    <Calendar className="h-3 w-3" />
-                    {new Date(input.created_at).toLocaleDateString()}
-                  </span>
-                  {result && (
-                    <span className="text-accent font-medium">
-                      {result.yield_prediction.toLocaleString()} kg/ha
-                    </span>
-                  )}
-                </div>
-              </div>
-              <Button
-                variant="ghost"
-                size="sm"
-                onClick={() => navigate(`/results/${input.id}`)}
+      <CardContent className="flex-1 flex flex-col justify-center">
+        {recent.length === 0 ? (
+          <div className="py-8 text-center space-y-3">
+            <p className="text-sm text-muted-foreground">
+              No predictions yet. Run your first analysis to get started.
+            </p>
+            <Button size="sm" onClick={() => navigate("/new-prediction")} className="gap-1.5">
+              <Sparkles className="h-4 w-4" />
+              Create First Prediction
+            </Button>
+          </div>
+        ) : (
+          <div className="space-y-2.5">
+            {recent.map(({ input, result }) => (
+              <div
+                key={input.id}
+                className="flex items-center justify-between gap-2 p-3 rounded-lg border bg-muted/20 hover:bg-muted/40 transition-colors"
               >
-                <Eye className="mr-2 h-4 w-4" />
-                View
-              </Button>
-            </div>
-          ))}
-        </div>
+                <div className="min-w-0">
+                  <p className="font-semibold text-sm truncate">
+                    {result?.best_crop || "Analysis"}
+                  </p>
+                  <div className="flex items-center gap-3 text-xs text-muted-foreground mt-0.5">
+                    <span className="flex items-center gap-1">
+                      <Calendar className="h-3 w-3" />
+                      {new Date(input.created_at).toLocaleDateString()}
+                    </span>
+                    {result && (
+                      <span className="text-primary font-medium">
+                        {result.yield_prediction.toLocaleString()} kg/ha
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={() => navigate(`/results/${input.id}`)}
+                  className="shrink-0 h-8 px-2.5"
+                >
+                  <Eye className="h-3.5 w-3.5 mr-1" />
+                  View
+                </Button>
+              </div>
+            ))}
+          </div>
+        )}
       </CardContent>
     </Card>
   );

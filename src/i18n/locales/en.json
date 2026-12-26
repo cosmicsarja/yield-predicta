@@ -10,7 +10,6 @@
     "smartTips": "Smart Tips",
     "aiChat": "AI Chat Assistant",
     "map": "Weather Map",
-    "about": "About Developers",
     "settings": "Settings",
     "logout": "Logout",
     "profile": "Profile",
@@ -80,7 +79,7 @@
       "subtitle": "Join farmers using AI to make smarter decisions and increase their yields",
       "button": "Get Started Free"
     },
-    "footer": "© 2025 Smart Agriculture Advisor. Powered by AI for Farmers.",
+    "footer": "© 2026 AgriAdvisor. Precision Farming & Agronomy Platform.",
     "trustedBy": "Trusted by Farmers Across India",
     "stats": {
       "farmers": "Active Farmers",
@@ -142,9 +141,9 @@
     "temperature": "Temperature",
     "tempDesc": "View temperature patterns across regions",
     "mapTitle": "Live Satellite Weather Map",
-    "mapDesc": "Powered by Zoom.earth — Switch layers to view wind, temperature, rainfall, and more.",
+    "mapDesc": "Powered by Windy — Switch layers to view rainfall, temperature, wind, humidity, and more.",
     "openFullscreen": "Open Fullscreen",
-    "zoomEarth": "Zoom.earth Live Map",
+    "zoomEarth": "Live Weather Map",
     "layers": "Weather Layers",
     "layerGuide": "Layer Guide",
     "usage": {
@@ -175,16 +174,6 @@
     "thinking": "Thinking...",
     "you": "You",
     "assistant": "Assistant"
-  },
-  "about": {
-    "title": "About the Development Team",
-    "institute": "Angadi Institute of Technology and Management, Belagavi",
-    "department": "5th Semester – Artificial Intelligence and Data Science",
-    "team": "Team Members",
-    "project": "Final Year Project – Smart Agriculture Advisor",
-    "mission": "Our Mission",
-    "missionDesc": "To empower farmers with AI-driven insights for better agricultural decisions.",
-    "connect": "Connect With Us"
   },
   "settings": {
     "title": "Settings",

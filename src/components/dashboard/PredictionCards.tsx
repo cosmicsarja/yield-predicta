@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Leaf, TrendingUp, Beaker } from "lucide-react";
+import { fetchPredictionStats } from "@/lib/dashboard-data";
 
 const PredictionCards = () => {
   const [stats, setStats] = useState({
@@ -16,84 +16,51 @@ const PredictionCards = () => {
 
   const fetchStats = async () => {
     try {
-      const { count: totalCount } = await supabase
-        .from("agri_inputs")
-        .select("*", { count: "exact", head: true });
-
-      const { data: results } = await supabase
-        .from("agri_results")
-        .select("best_crop, yield_prediction");
-
-      if (results && results.length > 0) {
-        const avgYield = results.reduce((sum, r) => sum + Number(r.yield_prediction), 0) / results.length;
-
-        const cropCounts: Record<string, number> = {};
-        results.forEach((r) => {
-          cropCounts[r.best_crop] = (cropCounts[r.best_crop] || 0) + 1;
-        });
-        const mostCommonCrop = Object.entries(cropCounts).sort((a, b) => b[1] - a[1])[0]?.[0] || "N/A";
-
-        setStats({
-          totalPredictions: totalCount || 0,
-          avgYield: Math.round(avgYield),
-          mostCommonCrop,
-        });
-      } else {
-        setStats({
-          totalPredictions: totalCount || 0,
-          avgYield: 0,
-          mostCommonCrop: "N/A",
-        });
-      }
+      const data = await fetchPredictionStats();
+      setStats(data);
     } catch (error) {
       console.error("Stats fetch error:", error);
     }
   };
 
   return (
-    <div className="grid gap-6 md:grid-cols-3 mb-8">
-      <Card className="shadow-medium hover:shadow-strong transition-smooth">
-        <CardHeader>
-          <div className="flex items-center gap-2">
-            <div className="p-2 bg-primary/10 rounded-lg">
-              <Leaf className="h-5 w-5 text-primary" />
-            </div>
-            <CardTitle className="text-base">Total Predictions</CardTitle>
+    <div className="grid gap-4 sm:grid-cols-3">
+      <Card className="shadow-soft hover:shadow-medium transition-smooth">
+        <CardHeader className="pb-2 flex flex-row items-center justify-between space-y-0">
+          <CardTitle className="text-sm font-medium text-muted-foreground">Total Predictions</CardTitle>
+          <div className="p-2 bg-primary/10 rounded-lg">
+            <Leaf className="h-4 w-4 text-primary" />
           </div>
         </CardHeader>
         <CardContent>
           <p className="text-3xl font-bold">{stats.totalPredictions}</p>
-          <CardDescription>AI analyses completed</CardDescription>
+          <CardDescription className="mt-1">Analyses saved locally</CardDescription>
         </CardContent>
       </Card>
 
-      <Card className="shadow-medium hover:shadow-strong transition-smooth">
-        <CardHeader>
-          <div className="flex items-center gap-2">
-            <div className="p-2 bg-accent/10 rounded-lg">
-              <TrendingUp className="h-5 w-5 text-accent" />
-            </div>
-            <CardTitle className="text-base">Avg. Yield</CardTitle>
+      <Card className="shadow-soft hover:shadow-medium transition-smooth">
+        <CardHeader className="pb-2 flex flex-row items-center justify-between space-y-0">
+          <CardTitle className="text-sm font-medium text-muted-foreground">Avg. Yield</CardTitle>
+          <div className="p-2 bg-accent/10 rounded-lg">
+            <TrendingUp className="h-4 w-4 text-accent" />
           </div>
         </CardHeader>
         <CardContent>
           <p className="text-3xl font-bold">{stats.avgYield.toLocaleString()}</p>
-          <CardDescription>kg/ha predicted</CardDescription>
+          <CardDescription className="mt-1">kg/ha predicted</CardDescription>
         </CardContent>
       </Card>
 
-      <Card className="shadow-medium hover:shadow-strong transition-smooth">
-        <CardHeader>
-          <div className="flex items-center gap-2">
-            <div className="p-2 bg-secondary/10 rounded-lg">
-              <Beaker className="h-5 w-5 text-secondary" />
-            </div>
-            <CardTitle className="text-base">Top Crop</CardTitle>
+      <Card className="shadow-soft hover:shadow-medium transition-smooth">
+        <CardHeader className="pb-2 flex flex-row items-center justify-between space-y-0">
+          <CardTitle className="text-sm font-medium text-muted-foreground">Top Crop</CardTitle>
+          <div className="p-2 bg-secondary/10 rounded-lg">
+            <Beaker className="h-4 w-4 text-secondary" />
           </div>
         </CardHeader>
         <CardContent>
-          <p className="text-2xl font-bold">{stats.mostCommonCrop}</p>
-          <CardDescription>Most recommended</CardDescription>
+          <p className="text-2xl font-bold truncate">{stats.mostCommonCrop}</p>
+          <CardDescription className="mt-1">Most recommended</CardDescription>
         </CardContent>
       </Card>
     </div>
